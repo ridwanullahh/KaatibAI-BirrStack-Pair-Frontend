@@ -1,0 +1,1 @@
+import{f as e,p as t}from"#entry";import{t as n}from"./lE3GOR9S.js";var r=e(async e=>{let r=n();if(r.checked||await r.check(),!r.isLoggedIn)return t(`/admin/login`)});export{r as default};

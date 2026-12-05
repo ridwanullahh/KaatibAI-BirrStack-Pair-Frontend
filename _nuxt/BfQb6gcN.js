@@ -1,0 +1,1 @@
+import{f as e,p as t}from"#entry";import{t as n}from"./DKPK9JxR.js";var r=e(async e=>{let r=n();if(r.checked||await r.check(),!r.isLoggedIn)return t(`/login?redirect=`+encodeURIComponent(e.fullPath))});export{r as default};
